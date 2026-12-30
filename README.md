@@ -27,7 +27,42 @@ chunks. Call `set_speed(model, 1.0)` to remove both hooks. The bundled axis cove
 the public English weights only, from 0.744× to 1.276×. A missing or mismatched
 weights fingerprint or a speed outside the calibrated range raises `ValueError`.
 
-## Measurements
+## Even speed across voices (experimental)
+
+For slower speech, try `--even` on one English sentence of at least five words
+(up to 50 tokens) on CPU.
+
+```sh
+pocket-tts-speed "The shop closes at six." --voice alba --speed 0.75 --even -o output.wav
+```
+
+In Python, import `generate_timed` from `pocket_tts_speed.timing` and call
+`generate_timed(model, state, text, 0.75)`. Reset any active speed with
+`set_speed(model, 1.0)` first.
+
+[Layer 3, head 8](https://github.com/kyutai-labs/pocket-tts/issues/347) is an
+attention head that tracks the word being read. A first pass at normal speed
+records word timings. The second pass compares progress with that reference
+and adjusts the speed every frame. This uses Pocket TTS internals and takes
+roughly twice the compute. Playback must wait for both passes to finish.
+
+Both tests found less error at 0.75×. At 1.2× the independent check found more
+error. Each arrow goes from `set_speed` to `--even`. We measured each voice's
+speed from total durations and took its absolute difference from the request.
+
+| Test | Requested | Mean error | Max error |
+|---|---:|---:|---:|
+| Study, 9 voices × 4 sentences | 0.75× | 0.050 → 0.008 | 0.225 → 0.018 |
+| | 0.90× | 0.036 → 0.012 | 0.138 → 0.023 |
+| | 1.10× | 0.032 → 0.010 | 0.050 → 0.020 |
+| | 1.20× | 0.051 → 0.015 | 0.090 → 0.031 |
+| Check, 5 voices × 2 new sentences | 0.75× | 0.069 → 0.018 | 0.167 → 0.034 |
+| | 1.20× | 0.019 → 0.029 | 0.035 → 0.067 |
+
+Whisper counted 5 → 8 word errors in 2,340 words in the study. In the check,
+both methods had 0 errors in 140 words at each speed. [Data and method](results/#word-timing).
+
+## Measurements with `set_speed`
 
 Nine built-in voices read four sentences each, all held out from fitting and calibration.
 Obtained speed is total duration at 1.0 divided by total duration at the requested speed.
@@ -56,10 +91,10 @@ for 0.75× and 1.17× for 1.2×, with as many word errors as in float32.
 ## Limits
 
 - The bundled axis is for the `english` model. Every other model needs its own.
-- The speed is approximate and depends on the voice, mostly when slowing down. At
+- With `set_speed`, speed depends on the voice, mostly when slowing down. At
   0.75×, `alba` slowed to 0.53× and the other eight voices reached 0.72–0.80×.
 - One `alba` reading at 0.75× came out at 0.43× and hit the length limit of Pocket TTS
-  just after its last word. It is included in the table. A slower one would be cut.
+  just after its last word. The table includes it.
 - No listening tests have been run.
 
 ## How it works

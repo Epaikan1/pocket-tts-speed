@@ -1,6 +1,6 @@
 # Measurement files
 
-Run `python results/table.py` from the repository root to print the README table.
+Run `python results/table.py` from the repository root to print the `set_speed` table.
 It uses only the Python standard library and the two final measurement files.
 
 * `verif_a.json` and `verif_b.json` contain 180 readings from the English axis in
@@ -32,6 +32,32 @@ It uses only the Python standard library and the two final measurement files.
 > The doctor told him to walk every morning and to stop drinking coffee after lunch.
 
 > When the storm was over, the children ran outside to look for broken branches.
+
+## Word timing
+
+* [even-study.tsv](even-study.tsv) compares nine voices on the four sentences in
+  [sentences.tsv](sentences.tsv), seeds 101–104. We fixed the correction rule on
+  the 12 axis voices before testing. The baseline comes from `verif_a.json` and
+  `verif_b.json`. The study ran generation and decoding in sequence and reused
+  one normal reading for all four speeds.
+* [even-check.tsv](even-check.tsv) repeats the comparison with five of those
+  voices, two new sentences and the public `generate_audio` API. Each corrected
+  reading used a fresh normal pass for timing.
+
+| Seed | Check sentence |
+|---:|---|
+| 901 | The old bridge was closed for repairs, and everyone had to walk around the lake. |
+| 902 | When the lights came back on, nobody could remember who had been speaking. |
+
+Each row pairs readings of the same sentence with the same seed. Sample counts
+cover the returned audio at 24 kHz. `normal` means 1×, `table` means `set_speed`
+and `even` counts only the corrected pass. Word errors use the same Whisper
+scoring as above.
+
+For each voice and requested speed, sum each sample column over the sentences.
+Divide the normal total by each method's total. Take the absolute difference
+from the requested speed, then the mean and maximum across voices. Sum word
+counts and errors separately for each speed.
 
 ## Sample equality check
 

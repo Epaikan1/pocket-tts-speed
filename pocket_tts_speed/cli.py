@@ -11,15 +11,26 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("text")
     parser.add_argument("--voice", default="alba")
     parser.add_argument("--speed", type=float, default=1.0)
+    parser.add_argument(
+        "--even",
+        action="store_true",
+        help="Track word timing in two passes (experimental, one sentence of 5+ words on CPU).",
+    )
     parser.add_argument("-o", "--output", required=True)
     args = parser.parse_args(argv)
     model = TTSModel.load_model(language="english")
     try:
-        set_speed(model, args.speed)
+        state = model.get_state_for_audio_prompt(args.voice)
+        if args.even:
+            from .timing import generate_timed
+
+            audio = generate_timed(model, state, args.text, args.speed)
+        else:
+            set_speed(model, args.speed)
+            audio = model.generate_audio(state, args.text)
     except ValueError as error:
         parser.error(str(error))
-    state = model.get_state_for_audio_prompt(args.voice)
-    write(args.output, model.sample_rate, model.generate_audio(state, args.text).numpy())
+    write(args.output, model.sample_rate, audio.numpy())
 
 
 if __name__ == "__main__":

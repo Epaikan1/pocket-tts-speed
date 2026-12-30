@@ -41,7 +41,7 @@
 <body>
 <main>
   <h1>Pocket TTS at other speeds</h1>
-  <p>Each voice reads one sentence three times, with the same model and the same random seed. Only one coordinate, in one layer, is held at a different value. Nothing is retrained and the audio is not stretched afterwards.</p>
+  <p>Each voice reads one sentence at different speeds with the same model and random seed. We change one coordinate in one layer during generation, without retraining or stretching the audio afterwards.</p>
   <p class="soft">Press a trace to listen. Vertical lines are one second apart. <a href="https://github.com/Epaikan1/pocket-tts-speed">Code and measurements</a></p>
 
   <section data-voice="marius" data-speeds="0.8 1.0 1.2">
@@ -52,10 +52,10 @@
     <h2>eponine</h2>
     <p class="said">“Most of the students had already left when the teacher finally found the missing key.”</p>
   </section>
-  <section data-voice="alba" data-speeds="0.75 1.0 1.2">
-    <h2>alba, where slowing down goes wrong</h2>
+  <section data-voice="alba" data-speeds="0.75 0.75-even 1.0 1.2">
+    <h2>alba, with and without word tracking</h2>
     <p class="said">“There is a small bakery near the station that sells warm bread until midnight.”</p>
-    <p>The speed depends on the voice, and alba is the worst of the nine voices tested. Here it slows down so much that it reaches the length limit of Pocket TTS just after the last word.</p>
+    <p>At 0.75×, alba slows to 0.43× and hits the length limit just after the last word. The corrected reading uses the experimental <code>--even</code> option. It tracks each word against a first pass at normal speed and adjusts the pace every frame.</p>
   </section>
 
   <footer class="soft">
@@ -107,14 +107,16 @@ async function draw(chart, audio, label) {
 }
 for (const section of document.querySelectorAll("section")) {
   const { voice, speeds } = section.dataset;
-  const rows = speeds.split(" ").map((speed) => {
+  const rows = speeds.split(" ").map((track) => {
+    const [speed, mode] = track.split("-");
+    const label = speed === "1.0" ? "Normal" : `${speed}× asked${mode === "even" ? ", corrected" : ""}`;
     const row = document.createElement("div"), name = document.createElement("div"), chart = document.createElement("div");
-    const audio = new Audio(`audio/${voice}-${speed}.flac`);
+    const audio = new Audio(`audio/${voice}-${track}.flac`);
     row.className = "track"; chart.className = "chart"; chart.style.setProperty("--span", SPAN);
-    name.innerHTML = `<b>${speed === "1.0" ? "Normal" : `${speed}× asked`}</b><small></small>`;
+    name.innerHTML = `<b>${label}</b><small></small>`;
     audio.controls = true; audio.preload = "metadata"; players.push(audio);
     chart.append(audio); row.append(name, chart); section.append(row);
-    return { speed, note: name.querySelector("small"), length: draw(chart, audio, `Play ${voice} at ${speed}×`) };
+    return { speed, note: name.querySelector("small"), length: draw(chart, audio, `Play ${voice}, ${label}`) };
   });
   Promise.all(rows.map((row) => row.length)).then((lengths) => {
     const normal = lengths[rows.findIndex((row) => row.speed === "1.0")];
