@@ -1,0 +1,15 @@
+English rate axis
+
+The file pocket_tts_speed/english.rate.safetensors derives from the English
+Pocket TTS weights by Kyutai, licensed under Creative Commons Attribution 4.0
+International (CC BY 4.0).
+https://huggingface.co/kyutai/pocket-tts-without-voice-cloning/tree/a7056f505a4a8ca72d8b5fb1440071d6f1a35739/languages/english
+https://creativecommons.org/licenses/by/4.0/
+
+Edris Paikan extracted a direction from layer 4 by stretching the model's
+continuous latents, calibrated it on built-in voices and added a weights
+fingerprint. The derived axis is distributed under CC BY 4.0.
+
+The code is licensed under the MIT License. The activation steering method
+comes from Francesco Verdini et al., Controlling Speaking Rate in
+Autoregressive TTS via Activation Steering, https://arxiv.org/abs/2609.33810.

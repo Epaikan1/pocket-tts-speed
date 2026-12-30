@@ -1,0 +1,194 @@
+[
+ {
+  "voix": "anna",
+  "phrase": 0,
+  "vitesse": 0.75,
+  "echantillons": 159360,
+  "erreurs": 0,
+  "mots": 19
+ },
+ {
+  "voix": "anna",
+  "phrase": 0,
+  "vitesse": 1.0,
+  "echantillons": 134400,
+  "erreurs": 0,
+  "mots": 19
+ },
+ {
+  "voix": "anna",
+  "phrase": 0,
+  "vitesse": 1.2,
+  "echantillons": 109440,
+  "erreurs": 0,
+  "mots": 19
+ },
+ {
+  "voix": "anna",
+  "phrase": 1,
+  "vitesse": 0.75,
+  "echantillons": 140160,
+  "erreurs": 0,
+  "mots": 17
+ },
+ {
+  "voix": "anna",
+  "phrase": 1,
+  "vitesse": 1.0,
+  "echantillons": 109440,
+  "erreurs": 0,
+  "mots": 17
+ },
+ {
+  "voix": "anna",
+  "phrase": 1,
+  "vitesse": 1.2,
+  "echantillons": 97920,
+  "erreurs": 0,
+  "mots": 17
+ },
+ {
+  "voix": "eponine",
+  "phrase": 0,
+  "vitesse": 0.75,
+  "echantillons": 161280,
+  "erreurs": 0,
+  "mots": 19
+ },
+ {
+  "voix": "eponine",
+  "phrase": 0,
+  "vitesse": 1.0,
+  "echantillons": 126720,
+  "erreurs": 0,
+  "mots": 19
+ },
+ {
+  "voix": "eponine",
+  "phrase": 0,
+  "vitesse": 1.2,
+  "echantillons": 105600,
+  "erreurs": 0,
+  "mots": 19
+ },
+ {
+  "voix": "eponine",
+  "phrase": 1,
+  "vitesse": 0.75,
+  "echantillons": 126720,
+  "erreurs": 0,
+  "mots": 17
+ },
+ {
+  "voix": "eponine",
+  "phrase": 1,
+  "vitesse": 1.0,
+  "echantillons": 105600,
+  "erreurs": 0,
+  "mots": 17
+ },
+ {
+  "voix": "eponine",
+  "phrase": 1,
+  "vitesse": 1.2,
+  "echantillons": 92160,
+  "erreurs": 0,
+  "mots": 17
+ },
+ {
+  "voix": "marius",
+  "phrase": 0,
+  "vitesse": 0.75,
+  "echantillons": 140160,
+  "erreurs": 0,
+  "mots": 19
+ },
+ {
+  "voix": "marius",
+  "phrase": 0,
+  "vitesse": 1.0,
+  "echantillons": 99840,
+  "erreurs": 1,
+  "mots": 19
+ },
+ {
+  "voix": "marius",
+  "phrase": 0,
+  "vitesse": 1.2,
+  "echantillons": 96000,
+  "erreurs": 1,
+  "mots": 19
+ },
+ {
+  "voix": "marius",
+  "phrase": 1,
+  "vitesse": 0.75,
+  "echantillons": 120960,
+  "erreurs": 0,
+  "mots": 17
+ },
+ {
+  "voix": "marius",
+  "phrase": 1,
+  "vitesse": 1.0,
+  "echantillons": 94080,
+  "erreurs": 0,
+  "mots": 17
+ },
+ {
+  "voix": "marius",
+  "phrase": 1,
+  "vitesse": 1.2,
+  "echantillons": 80640,
+  "erreurs": 0,
+  "mots": 17
+ },
+ {
+  "voix": "stuart_bell",
+  "phrase": 0,
+  "vitesse": 0.75,
+  "echantillons": 195840,
+  "erreurs": 0,
+  "mots": 19
+ },
+ {
+  "voix": "stuart_bell",
+  "phrase": 0,
+  "vitesse": 1.0,
+  "echantillons": 132480,
+  "erreurs": 0,
+  "mots": 19
+ },
+ {
+  "voix": "stuart_bell",
+  "phrase": 0,
+  "vitesse": 1.2,
+  "echantillons": 111360,
+  "erreurs": 0,
+  "mots": 19
+ },
+ {
+  "voix": "stuart_bell",
+  "phrase": 1,
+  "vitesse": 0.75,
+  "echantillons": 168960,
+  "erreurs": 0,
+  "mots": 17
+ },
+ {
+  "voix": "stuart_bell",
+  "phrase": 1,
+  "vitesse": 1.0,
+  "echantillons": 120960,
+  "erreurs": 0,
+  "mots": 17
+ },
+ {
+  "voix": "stuart_bell",
+  "phrase": 1,
+  "vitesse": 1.2,
+  "echantillons": 97920,
+  "erreurs": 0,
+  "mots": 17
+ }
+]

@@ -1,0 +1,722 @@
+[
+ {
+  "voix": "eponine",
+  "phrase": 0,
+  "vitesse": 1.0,
+  "echantillons": 126720,
+  "erreurs": 0,
+  "mots": 19,
+  "lu": "The museum closes early on Sundays, so you will have to hurry if you want to see the paintings."
+ },
+ {
+  "voix": "eponine",
+  "phrase": 0,
+  "vitesse": 0.75,
+  "echantillons": 159360,
+  "erreurs": 0,
+  "mots": 19,
+  "lu": "The museum closes early on Sundays, so you will have to hurry if you want to see the paintings."
+ },
+ {
+  "voix": "eponine",
+  "phrase": 0,
+  "vitesse": 0.9,
+  "echantillons": 144000,
+  "erreurs": 0,
+  "mots": 19,
+  "lu": "The museum closes early on Sundays, so you will have to hurry if you want to see the paintings."
+ },
+ {
+  "voix": "eponine",
+  "phrase": 0,
+  "vitesse": 1.1,
+  "echantillons": 119040,
+  "erreurs": 0,
+  "mots": 19,
+  "lu": "The museum closes early on Sundays, so you will have to hurry if you want to see the paintings."
+ },
+ {
+  "voix": "eponine",
+  "phrase": 0,
+  "vitesse": 1.2,
+  "echantillons": 105600,
+  "erreurs": 0,
+  "mots": 19,
+  "lu": "The museum closes early on Sundays, so you will have to hurry if you want to see the paintings."
+ },
+ {
+  "voix": "eponine",
+  "phrase": 1,
+  "vitesse": 1.0,
+  "echantillons": 101760,
+  "erreurs": 0,
+  "mots": 17,
+  "lu": "He put the letter in his pocket and decided to read it only when he got home."
+ },
+ {
+  "voix": "eponine",
+  "phrase": 1,
+  "vitesse": 0.75,
+  "echantillons": 140160,
+  "erreurs": 0,
+  "mots": 17,
+  "lu": "He put the letter in his pocket and decided to read it only when he got home."
+ },
+ {
+  "voix": "eponine",
+  "phrase": 1,
+  "vitesse": 0.9,
+  "echantillons": 115200,
+  "erreurs": 0,
+  "mots": 17,
+  "lu": "He put the letter in his pocket and decided to read it only when he got home."
+ },
+ {
+  "voix": "eponine",
+  "phrase": 1,
+  "vitesse": 1.1,
+  "echantillons": 97920,
+  "erreurs": 0,
+  "mots": 17,
+  "lu": "He put the letter in his pocket and decided to read it only when he got home."
+ },
+ {
+  "voix": "eponine",
+  "phrase": 1,
+  "vitesse": 1.2,
+  "echantillons": 86400,
+  "erreurs": 0,
+  "mots": 17,
+  "lu": "He put the letter in his pocket and decided to read it only when he got home."
+ },
+ {
+  "voix": "eponine",
+  "phrase": 2,
+  "vitesse": 1.0,
+  "echantillons": 101760,
+  "erreurs": 0,
+  "mots": 15,
+  "lu": "Most of the students had already left when the teacher finally found the missing key."
+ },
+ {
+  "voix": "eponine",
+  "phrase": 2,
+  "vitesse": 0.75,
+  "echantillons": 130560,
+  "erreurs": 0,
+  "mots": 15,
+  "lu": "Most of the students had already left when the teacher finally found the missing key."
+ },
+ {
+  "voix": "eponine",
+  "phrase": 2,
+  "vitesse": 0.9,
+  "echantillons": 119040,
+  "erreurs": 0,
+  "mots": 15,
+  "lu": "Most of the students had already left when the teacher finally found the missing key."
+ },
+ {
+  "voix": "eponine",
+  "phrase": 2,
+  "vitesse": 1.1,
+  "echantillons": 97920,
+  "erreurs": 0,
+  "mots": 15,
+  "lu": "Most of the students had already left when the teacher finally found the missing key."
+ },
+ {
+  "voix": "eponine",
+  "phrase": 2,
+  "vitesse": 1.2,
+  "echantillons": 92160,
+  "erreurs": 0,
+  "mots": 15,
+  "lu": "Most of the students had already left when the teacher finally found the missing key."
+ },
+ {
+  "voix": "eponine",
+  "phrase": 3,
+  "vitesse": 1.0,
+  "echantillons": 113280,
+  "erreurs": 0,
+  "mots": 14,
+  "lu": "There is a small bakery near the station that sells warm bread until midnight."
+ },
+ {
+  "voix": "eponine",
+  "phrase": 3,
+  "vitesse": 0.75,
+  "echantillons": 140160,
+  "erreurs": 0,
+  "mots": 14,
+  "lu": "There is a small bakery near the station that sells warm bread until midnight."
+ },
+ {
+  "voix": "eponine",
+  "phrase": 3,
+  "vitesse": 0.9,
+  "echantillons": 124800,
+  "erreurs": 0,
+  "mots": 14,
+  "lu": "There is a small bakery near the station that sells warm bread until midnight."
+ },
+ {
+  "voix": "eponine",
+  "phrase": 3,
+  "vitesse": 1.1,
+  "echantillons": 101760,
+  "erreurs": 0,
+  "mots": 14,
+  "lu": "There is a small bakery near the station that sells warm bread until midnight."
+ },
+ {
+  "voix": "eponine",
+  "phrase": 3,
+  "vitesse": 1.2,
+  "echantillons": 97920,
+  "erreurs": 0,
+  "mots": 14,
+  "lu": "There is a small bakery near the station that sells warm bread until midnight."
+ },
+ {
+  "voix": "fantine",
+  "phrase": 0,
+  "vitesse": 1.0,
+  "echantillons": 113280,
+  "erreurs": 0,
+  "mots": 19,
+  "lu": "The museum closes early on Sundays so you will have to hurry if you want to see the paintings."
+ },
+ {
+  "voix": "fantine",
+  "phrase": 0,
+  "vitesse": 0.75,
+  "echantillons": 157440,
+  "erreurs": 0,
+  "mots": 19,
+  "lu": "The museum closes early on Sundays, so you will have to hurry if you want to see the paintings."
+ },
+ {
+  "voix": "fantine",
+  "phrase": 0,
+  "vitesse": 0.9,
+  "echantillons": 130560,
+  "erreurs": 0,
+  "mots": 19,
+  "lu": "The museum closes early on Sundays, so you will have to hurry if you want to see the paintings."
+ },
+ {
+  "voix": "fantine",
+  "phrase": 0,
+  "vitesse": 1.1,
+  "echantillons": 105600,
+  "erreurs": 0,
+  "mots": 19,
+  "lu": "The museum closes early on Sundays so you will have to hurry if you want to see the paintings."
+ },
+ {
+  "voix": "fantine",
+  "phrase": 0,
+  "vitesse": 1.2,
+  "echantillons": 101760,
+  "erreurs": 0,
+  "mots": 19,
+  "lu": "The museum closes early on Sundays so you will have to hurry if you want to see the paintings."
+ },
+ {
+  "voix": "fantine",
+  "phrase": 1,
+  "vitesse": 1.0,
+  "echantillons": 97920,
+  "erreurs": 0,
+  "mots": 17,
+  "lu": "He put the letter in his pocket and decided to read it only when he got home."
+ },
+ {
+  "voix": "fantine",
+  "phrase": 1,
+  "vitesse": 0.75,
+  "echantillons": 132480,
+  "erreurs": 0,
+  "mots": 17,
+  "lu": "He put the letter in his pocket and decided to read it only when he got home."
+ },
+ {
+  "voix": "fantine",
+  "phrase": 1,
+  "vitesse": 0.9,
+  "echantillons": 109440,
+  "erreurs": 0,
+  "mots": 17,
+  "lu": "He put the letter in his pocket and decided to read it only when he got home."
+ },
+ {
+  "voix": "fantine",
+  "phrase": 1,
+  "vitesse": 1.1,
+  "echantillons": 92160,
+  "erreurs": 0,
+  "mots": 17,
+  "lu": "He put the letter in his pocket and decided to read it only when he got home."
+ },
+ {
+  "voix": "fantine",
+  "phrase": 1,
+  "vitesse": 1.2,
+  "echantillons": 88320,
+  "erreurs": 0,
+  "mots": 17,
+  "lu": "He put the letter in his pocket and decided to read it only when he got home."
+ },
+ {
+  "voix": "fantine",
+  "phrase": 2,
+  "vitesse": 1.0,
+  "echantillons": 99840,
+  "erreurs": 0,
+  "mots": 15,
+  "lu": "Most of the students had already left when the teacher finally found the missing key."
+ },
+ {
+  "voix": "fantine",
+  "phrase": 2,
+  "vitesse": 0.75,
+  "echantillons": 130560,
+  "erreurs": 0,
+  "mots": 15,
+  "lu": "Most of the students had already left when the teacher finally found the missing key"
+ },
+ {
+  "voix": "fantine",
+  "phrase": 2,
+  "vitesse": 0.9,
+  "echantillons": 111360,
+  "erreurs": 0,
+  "mots": 15,
+  "lu": "Most of the students had already left when the teacher finally found the missing key."
+ },
+ {
+  "voix": "fantine",
+  "phrase": 2,
+  "vitesse": 1.1,
+  "echantillons": 92160,
+  "erreurs": 0,
+  "mots": 15,
+  "lu": "Most of the students had already left when the teacher finally found the missing key."
+ },
+ {
+  "voix": "fantine",
+  "phrase": 2,
+  "vitesse": 1.2,
+  "echantillons": 86400,
+  "erreurs": 0,
+  "mots": 15,
+  "lu": "Most of the students had already left when the teacher finally found the missing key."
+ },
+ {
+  "voix": "fantine",
+  "phrase": 3,
+  "vitesse": 1.0,
+  "echantillons": 103680,
+  "erreurs": 0,
+  "mots": 14,
+  "lu": "There is a small bakery near the station that sells warm bread until midnight."
+ },
+ {
+  "voix": "fantine",
+  "phrase": 3,
+  "vitesse": 0.75,
+  "echantillons": 142080,
+  "erreurs": 0,
+  "mots": 14,
+  "lu": "There is a small bakery near the station that sells warm bread until midnight."
+ },
+ {
+  "voix": "fantine",
+  "phrase": 3,
+  "vitesse": 0.9,
+  "echantillons": 117120,
+  "erreurs": 0,
+  "mots": 14,
+  "lu": "There is a small bakery near the station that sells warm bread until midnight."
+ },
+ {
+  "voix": "fantine",
+  "phrase": 3,
+  "vitesse": 1.1,
+  "echantillons": 96000,
+  "erreurs": 0,
+  "mots": 14,
+  "lu": "There is a small bakery near the station that sells warm bread until midnight."
+ },
+ {
+  "voix": "fantine",
+  "phrase": 3,
+  "vitesse": 1.2,
+  "echantillons": 88320,
+  "erreurs": 0,
+  "mots": 14,
+  "lu": "There is a small bakery near the station that sells warm bread until midnight."
+ },
+ {
+  "voix": "marius",
+  "phrase": 0,
+  "vitesse": 1.0,
+  "echantillons": 107520,
+  "erreurs": 1,
+  "mots": 19,
+  "lu": "The museum closes early on Sunday so you will have to hurry if you want to see the paintings."
+ },
+ {
+  "voix": "marius",
+  "phrase": 0,
+  "vitesse": 0.75,
+  "echantillons": 142080,
+  "erreurs": 0,
+  "mots": 19,
+  "lu": "The museum closes early on Sundays, so you will have to hurry if you want to see the paintings."
+ },
+ {
+  "voix": "marius",
+  "phrase": 0,
+  "vitesse": 0.9,
+  "echantillons": 122880,
+  "erreurs": 0,
+  "mots": 19,
+  "lu": "The museum closes early on Sundays, so you will have to hurry if you want to see the paintings."
+ },
+ {
+  "voix": "marius",
+  "phrase": 0,
+  "vitesse": 1.1,
+  "echantillons": 103680,
+  "erreurs": 1,
+  "mots": 19,
+  "lu": "The museum closes early on Sunday so you will have to hurry if you want to see the paintings."
+ },
+ {
+  "voix": "marius",
+  "phrase": 0,
+  "vitesse": 1.2,
+  "echantillons": 96000,
+  "erreurs": 1,
+  "mots": 19,
+  "lu": "The museum closes early on Sunday so you will have to hurry if you want to see the paintings."
+ },
+ {
+  "voix": "marius",
+  "phrase": 1,
+  "vitesse": 1.0,
+  "echantillons": 94080,
+  "erreurs": 0,
+  "mots": 17,
+  "lu": "He put the letter in his pocket and decided to read it only when he got home."
+ },
+ {
+  "voix": "marius",
+  "phrase": 1,
+  "vitesse": 0.75,
+  "echantillons": 120960,
+  "erreurs": 0,
+  "mots": 17,
+  "lu": "He put the letter in his pocket and decided to read it only when he got home."
+ },
+ {
+  "voix": "marius",
+  "phrase": 1,
+  "vitesse": 0.9,
+  "echantillons": 107520,
+  "erreurs": 0,
+  "mots": 17,
+  "lu": "He put the letter in his pocket and decided to read it only when he got home."
+ },
+ {
+  "voix": "marius",
+  "phrase": 1,
+  "vitesse": 1.1,
+  "echantillons": 86400,
+  "erreurs": 0,
+  "mots": 17,
+  "lu": "He put the letter in his pocket and decided to read it only when he got home."
+ },
+ {
+  "voix": "marius",
+  "phrase": 1,
+  "vitesse": 1.2,
+  "echantillons": 86400,
+  "erreurs": 0,
+  "mots": 17,
+  "lu": "He put the letter in his pocket and decided to read it only when he got home."
+ },
+ {
+  "voix": "marius",
+  "phrase": 2,
+  "vitesse": 1.0,
+  "echantillons": 90240,
+  "erreurs": 0,
+  "mots": 15,
+  "lu": "Most of the students had already left when the teacher finally found the missing key."
+ },
+ {
+  "voix": "marius",
+  "phrase": 2,
+  "vitesse": 0.75,
+  "echantillons": 119040,
+  "erreurs": 0,
+  "mots": 15,
+  "lu": "Most of the students had already left when the teacher finally found the missing key."
+ },
+ {
+  "voix": "marius",
+  "phrase": 2,
+  "vitesse": 0.9,
+  "echantillons": 109440,
+  "erreurs": 0,
+  "mots": 15,
+  "lu": "Most of the students had already left when the teacher finally found the missing key."
+ },
+ {
+  "voix": "marius",
+  "phrase": 2,
+  "vitesse": 1.1,
+  "echantillons": 88320,
+  "erreurs": 0,
+  "mots": 15,
+  "lu": "Most of the students had already left when the teacher finally found the missing key."
+ },
+ {
+  "voix": "marius",
+  "phrase": 2,
+  "vitesse": 1.2,
+  "echantillons": 84480,
+  "erreurs": 0,
+  "mots": 15,
+  "lu": "Most of the students had already left when the teacher finally found the missing key."
+ },
+ {
+  "voix": "marius",
+  "phrase": 3,
+  "vitesse": 1.0,
+  "echantillons": 103680,
+  "erreurs": 0,
+  "mots": 14,
+  "lu": "There is a small bakery near the station that sells warm bread until midnight."
+ },
+ {
+  "voix": "marius",
+  "phrase": 3,
+  "vitesse": 0.75,
+  "echantillons": 140160,
+  "erreurs": 0,
+  "mots": 14,
+  "lu": "There's a small bakery near the station that sells warm bread until midnight."
+ },
+ {
+  "voix": "marius",
+  "phrase": 3,
+  "vitesse": 0.9,
+  "echantillons": 119040,
+  "erreurs": 0,
+  "mots": 14,
+  "lu": "There is a small bakery near the station that sells warm bread until midnight."
+ },
+ {
+  "voix": "marius",
+  "phrase": 3,
+  "vitesse": 1.1,
+  "echantillons": 96000,
+  "erreurs": 0,
+  "mots": 14,
+  "lu": "There is a small bakery near the station that sells warm bread until midnight."
+ },
+ {
+  "voix": "marius",
+  "phrase": 3,
+  "vitesse": 1.2,
+  "echantillons": 88320,
+  "erreurs": 0,
+  "mots": 14,
+  "lu": "There's a small bakery near the station that sells warm bread until midnight."
+ },
+ {
+  "voix": "stuart_bell",
+  "phrase": 0,
+  "vitesse": 1.0,
+  "echantillons": 138240,
+  "erreurs": 0,
+  "mots": 19,
+  "lu": "The museum closes early on Sundays, so you will have to hurry if you want to see the paintings."
+ },
+ {
+  "voix": "stuart_bell",
+  "phrase": 0,
+  "vitesse": 0.75,
+  "echantillons": 184320,
+  "erreurs": 0,
+  "mots": 19,
+  "lu": "The museum closes early on Sundays, so you will have to hurry if you want to see the paintings."
+ },
+ {
+  "voix": "stuart_bell",
+  "phrase": 0,
+  "vitesse": 0.9,
+  "echantillons": 159360,
+  "erreurs": 0,
+  "mots": 19,
+  "lu": "The museum closes early on Sundays, so you will have to hurry if you want to see the paintings."
+ },
+ {
+  "voix": "stuart_bell",
+  "phrase": 0,
+  "vitesse": 1.1,
+  "echantillons": 122880,
+  "erreurs": 0,
+  "mots": 19,
+  "lu": "The museum closes early on Sundays, so you will have to hurry if you want to see the paintings."
+ },
+ {
+  "voix": "stuart_bell",
+  "phrase": 0,
+  "vitesse": 1.2,
+  "echantillons": 115200,
+  "erreurs": 0,
+  "mots": 19,
+  "lu": "The museum closes early on Sundays so you will have to hurry if you want to see the paintings."
+ },
+ {
+  "voix": "stuart_bell",
+  "phrase": 1,
+  "vitesse": 1.0,
+  "echantillons": 128640,
+  "erreurs": 0,
+  "mots": 17,
+  "lu": "He put the letter in his pocket and decided to read it only when he got home."
+ },
+ {
+  "voix": "stuart_bell",
+  "phrase": 1,
+  "vitesse": 0.75,
+  "echantillons": 151680,
+  "erreurs": 0,
+  "mots": 17,
+  "lu": "He put the letter in his pocket and decided to read it only when he got home."
+ },
+ {
+  "voix": "stuart_bell",
+  "phrase": 1,
+  "vitesse": 0.9,
+  "echantillons": 140160,
+  "erreurs": 0,
+  "mots": 17,
+  "lu": "He put the letter in his pocket and decided to read it only when he got home."
+ },
+ {
+  "voix": "stuart_bell",
+  "phrase": 1,
+  "vitesse": 1.1,
+  "echantillons": 103680,
+  "erreurs": 0,
+  "mots": 17,
+  "lu": "He put the letter in his pocket and decided to read it only when he got home."
+ },
+ {
+  "voix": "stuart_bell",
+  "phrase": 1,
+  "vitesse": 1.2,
+  "echantillons": 97920,
+  "erreurs": 0,
+  "mots": 17,
+  "lu": "He put the letter in his pocket and decided to read it only when he got home"
+ },
+ {
+  "voix": "stuart_bell",
+  "phrase": 2,
+  "vitesse": 1.0,
+  "echantillons": 113280,
+  "erreurs": 0,
+  "mots": 15,
+  "lu": "Most of the students had already left when the teacher finally found the missing key."
+ },
+ {
+  "voix": "stuart_bell",
+  "phrase": 2,
+  "vitesse": 0.75,
+  "echantillons": 147840,
+  "erreurs": 0,
+  "mots": 15,
+  "lu": "Most of the students had already left when the teacher finally found the missing key."
+ },
+ {
+  "voix": "stuart_bell",
+  "phrase": 2,
+  "vitesse": 0.9,
+  "echantillons": 122880,
+  "erreurs": 0,
+  "mots": 15,
+  "lu": "Most of the students had already left when the teacher finally found the missing key."
+ },
+ {
+  "voix": "stuart_bell",
+  "phrase": 2,
+  "vitesse": 1.1,
+  "echantillons": 99840,
+  "erreurs": 0,
+  "mots": 15,
+  "lu": "Most of the students had already left when the teacher finally found the missing key."
+ },
+ {
+  "voix": "stuart_bell",
+  "phrase": 2,
+  "vitesse": 1.2,
+  "echantillons": 88320,
+  "erreurs": 0,
+  "mots": 15,
+  "lu": "Most of the students had already left when the teacher finally found the missing key"
+ },
+ {
+  "voix": "stuart_bell",
+  "phrase": 3,
+  "vitesse": 1.0,
+  "echantillons": 120960,
+  "erreurs": 0,
+  "mots": 14,
+  "lu": "There is a small bakery near the station that sells warm bread until midnight."
+ },
+ {
+  "voix": "stuart_bell",
+  "phrase": 3,
+  "vitesse": 0.75,
+  "echantillons": 163200,
+  "erreurs": 0,
+  "mots": 14,
+  "lu": "There is a small bakery near the station that sells warm bread until midnight."
+ },
+ {
+  "voix": "stuart_bell",
+  "phrase": 3,
+  "vitesse": 0.9,
+  "echantillons": 130560,
+  "erreurs": 0,
+  "mots": 14,
+  "lu": "There is a small bakery near the station that sells warm bread until midnight."
+ },
+ {
+  "voix": "stuart_bell",
+  "phrase": 3,
+  "vitesse": 1.1,
+  "echantillons": 109440,
+  "erreurs": 0,
+  "mots": 14,
+  "lu": "There is a small bakery near the station that sells warm bread until midnight."
+ },
+ {
+  "voix": "stuart_bell",
+  "phrase": 3,
+  "vitesse": 1.2,
+  "echantillons": 99840,
+  "erreurs": 0,
+  "mots": 14,
+  "lu": "There is a small bakery near the station that sells warm bread until midnight."
+ }
+]

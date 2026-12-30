@@ -1,0 +1,146 @@
+{
+  "alba": {
+    "The museum closes early on Sundays, so you will have to hurry if you want to see the paintings.": {
+      "1.0": 103680,
+      "0.75": 168960,
+      "0.9": 130560,
+      "1.1": 97920,
+      "1.2": 90240
+    },
+    "He put the letter in his pocket and decided to read it only when he got home.": {
+      "1.0": 86400,
+      "0.75": 182400,
+      "0.9": 99840,
+      "1.1": 78720,
+      "1.2": 72960
+    }
+  },
+  "anna": {
+    "The museum closes early on Sundays, so you will have to hurry if you want to see the paintings.": {
+      "1.0": 136320,
+      "0.75": 159360,
+      "0.9": 145920,
+      "1.1": 124800,
+      "1.2": 107520
+    },
+    "He put the letter in his pocket and decided to read it only when he got home.": {
+      "1.0": 107520,
+      "0.75": 136320,
+      "0.9": 117120,
+      "1.1": 101760,
+      "1.2": 90240
+    }
+  },
+  "bill_boerst": {
+    "The museum closes early on Sundays, so you will have to hurry if you want to see the paintings.": {
+      "1.0": 124800,
+      "0.75": 149760,
+      "0.9": 128640,
+      "1.1": 117120,
+      "1.2": 101760
+    },
+    "He put the letter in his pocket and decided to read it only when he got home.": {
+      "1.0": 97920,
+      "0.75": 122880,
+      "0.9": 105600,
+      "1.1": 92160,
+      "1.2": 88320
+    }
+  },
+  "caro_davy": {
+    "The museum closes early on Sundays, so you will have to hurry if you want to see the paintings.": {
+      "1.0": 130560,
+      "0.75": 170880,
+      "0.9": 149760,
+      "1.1": 124800,
+      "1.2": 119040
+    },
+    "He put the letter in his pocket and decided to read it only when he got home.": {
+      "1.0": 113280,
+      "0.75": 142080,
+      "0.9": 134400,
+      "1.1": 113280,
+      "1.2": 96000
+    }
+  },
+  "charles": {
+    "The museum closes early on Sundays, so you will have to hurry if you want to see the paintings.": {
+      "1.0": 111360,
+      "0.75": 153600,
+      "0.9": 136320,
+      "1.1": 107520,
+      "1.2": 101760
+    },
+    "He put the letter in his pocket and decided to read it only when he got home.": {
+      "1.0": 96000,
+      "0.75": 128640,
+      "0.9": 109440,
+      "1.1": 88320,
+      "1.2": 84480
+    }
+  },
+  "eponine": {
+    "The museum closes early on Sundays, so you will have to hurry if you want to see the paintings.": {
+      "1.0": 126720,
+      "0.75": 149760,
+      "0.9": 144000,
+      "1.1": 117120,
+      "1.2": 105600
+    },
+    "He put the letter in his pocket and decided to read it only when he got home.": {
+      "1.0": 101760,
+      "0.75": 140160,
+      "0.9": 115200,
+      "1.1": 97920,
+      "1.2": 86400
+    }
+  },
+  "fantine": {
+    "The museum closes early on Sundays, so you will have to hurry if you want to see the paintings.": {
+      "1.0": 113280,
+      "0.75": 151680,
+      "0.9": 130560,
+      "1.1": 105600,
+      "1.2": 99840
+    },
+    "He put the letter in his pocket and decided to read it only when he got home.": {
+      "1.0": 97920,
+      "0.75": 122880,
+      "0.9": 109440,
+      "1.1": 92160,
+      "1.2": 88320
+    }
+  },
+  "marius": {
+    "The museum closes early on Sundays, so you will have to hurry if you want to see the paintings.": {
+      "1.0": 107520,
+      "0.75": 145920,
+      "0.9": 122880,
+      "1.1": 103680,
+      "1.2": 96000
+    },
+    "He put the letter in his pocket and decided to read it only when he got home.": {
+      "1.0": 94080,
+      "0.75": 120960,
+      "0.9": 107520,
+      "1.1": 86400,
+      "1.2": 86400
+    }
+  },
+  "stuart_bell": {
+    "The museum closes early on Sundays, so you will have to hurry if you want to see the paintings.": {
+      "1.0": 138240,
+      "0.75": 197760,
+      "0.9": 159360,
+      "1.1": 124800,
+      "1.2": 115200
+    },
+    "He put the letter in his pocket and decided to read it only when he got home.": {
+      "1.0": 128640,
+      "0.75": 167040,
+      "0.9": 138240,
+      "1.1": 103680,
+      "1.2": 97920
+    }
+  }
+}

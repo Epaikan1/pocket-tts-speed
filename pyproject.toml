@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pocket-tts-speed"
+version = "0.1.0"
+description = "Frame-by-frame speaking rate control for Kyutai Pocket TTS"
+authors = [{name = "Edris Paikan"}]
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE"]
+dependencies = [
+    "pocket-tts>=4.0.1",
+    # pocket-tts 4.0.1, the latest on PyPI, does not load with tokenizers 1.0.
+    "tokenizers<1",
+    "numpy",
+    "safetensors",
+    "scipy",
+    "torch",
+    "typer",
+]
+
+[project.urls]
+Repository = "https://github.com/Epaikan1/pocket-tts-speed"
+
+[project.scripts]
+pocket-tts-speed = "pocket_tts_speed.cli:main"
+
+[tool.setuptools]
+packages = ["pocket_tts_speed"]
+
+[tool.setuptools.package-data]
+pocket_tts_speed = ["*.safetensors"]
+
+[tool.pytest.ini_options]
+markers = ["model: requires cached Pocket TTS weights and voices"]
+
+[tool.ruff]
+line-length = 100

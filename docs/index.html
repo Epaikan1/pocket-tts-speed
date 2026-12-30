@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Audio samples of speaking rate control for Pocket TTS, without retraining.">
+<title>Pocket TTS at other speeds</title>
+<link rel="icon" href="data:,">
+<style>
+  :root { --paper: #f3f7f2; --grid: #c9ddcf; --ink: #1c2a55; --soft: #55627f; --pen: #d8432a; --slip: #fff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --paper: #0e1613; --grid: #24382f; --ink: #cfdcff; --soft: #93a3bf; --pen: #ff7d58; --slip: #15211c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.55 "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 56px 20px 72px; }
+  h1 { font-size: clamp(30px, 6vw, 46px); line-height: 1.1; letter-spacing: -.02em; margin: 0 0 14px; text-wrap: balance; }
+  h2 { font-size: 21px; margin: 0; }
+  p { margin: 0 0 14px; max-width: 64ch; }
+  a { color: inherit; text-decoration-color: var(--pen); text-underline-offset: 3px; }
+  .soft { color: var(--soft); }
+  section { margin-top: 44px; }
+  .said { margin: 2px 0 14px; color: var(--soft); }
+  .track { display: grid; grid-template-columns: 116px 1fr; gap: 0 14px; align-items: center; margin-bottom: 8px; }
+  .track b, .track small { display: block; line-height: 1.3; font-variant-numeric: tabular-nums; }
+  .track small { color: var(--soft); font-size: 13.5px; }
+  .chart { background: repeating-linear-gradient(90deg, var(--grid) 0 1px, transparent 1px calc(100% / var(--span))), var(--slip); border-bottom: 1px solid var(--grid); }
+  .chart button { position: relative; display: block; height: 64px; width: var(--length); padding: 0; border: 0; background: none; color: var(--ink); cursor: pointer; }
+  .chart button::before { content: ""; position: absolute; left: 5px; top: 50%; translate: 0 -50%; border: solid transparent; border-width: 6px 0 6px 10px; border-left-color: var(--pen); }
+  .chart button.playing::before { width: 10px; height: 10px; border: 0; background: var(--pen); }
+  .chart button:focus-visible { outline: 3px solid var(--pen); outline-offset: 2px; }
+  .chart button:hover path { opacity: .72; }
+  .chart svg { display: block; width: 100%; height: 100%; }
+  .chart audio { width: 100%; }
+  path { stroke: currentColor; stroke-width: 1.6; vector-effect: non-scaling-stroke; }
+  .played { stroke: var(--pen); }
+  footer { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--grid); font-size: 15px; }
+  @media (max-width: 560px) { .track { grid-template-columns: 1fr; gap: 4px; margin-bottom: 14px; } .track small { display: inline; margin-left: 8px; } .track b { display: inline; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Pocket TTS at other speeds</h1>
+  <p>Each voice reads one sentence three times, with the same model and the same random seed. Only one coordinate, in one layer, is held at a different value. Nothing is retrained and the audio is not stretched afterwards.</p>
+  <p class="soft">Press a trace to listen. Vertical lines are one second apart. <a href="https://github.com/Epaikan1/pocket-tts-speed">Code and measurements</a></p>
+
+  <section data-voice="marius" data-speeds="0.8 1.0 1.2">
+    <h2>marius</h2>
+    <p class="said">“He put the letter in his pocket and decided to read it only when he got home.”</p>
+  </section>
+  <section data-voice="eponine" data-speeds="0.8 1.0 1.2">
+    <h2>eponine</h2>
+    <p class="said">“Most of the students had already left when the teacher finally found the missing key.”</p>
+  </section>
+  <section data-voice="alba" data-speeds="0.75 1.0 1.2">
+    <h2>alba, where slowing down goes wrong</h2>
+    <p class="said">“There is a small bakery near the station that sells warm bread until midnight.”</p>
+    <p>The speed depends on the voice, and alba is the worst of the nine voices tested. Here it slows down so much that it reaches the length limit of Pocket TTS just after the last word.</p>
+  </section>
+
+  <footer class="soft">
+    <p>The method comes from <a href="https://arxiv.org/abs/2609.33810">Verdini et al., 2026</a>. Pocket TTS and its voices are by <a href="https://github.com/kyutai-labs/pocket-tts">Kyutai</a>, which is not involved in this project. Voices: marius from the Unmute voice donations (CC0), eponine from VCTK (CC BY 4.0), alba by Alba MacKenna (CC BY 4.0).</p>
+  </footer>
+</main>
+<script>
+const SPAN = 9, players = [];
+const element = (name, attributes = {}) => {
+  const node = document.createElementNS("http://www.w3.org/2000/svg", name);
+  for (const [key, value] of Object.entries(attributes)) node.setAttribute(key, value);
+  return node;
+};
+function trace(samples, rate) {
+  const step = Math.round(rate / 50);
+  let path = "";
+  for (let i = 0, x = 0.5; i < samples.length; i += step, x++) {
+    let peak = 0.012;
+    for (let j = i; j < Math.min(i + step, samples.length); j++) peak = Math.max(peak, Math.abs(samples[j]));
+    path += `M${x} ${(50 - peak * 75).toFixed(1)}V${(50 + peak * 75).toFixed(1)}`;
+  }
+  return [path, Math.ceil(samples.length / step)];
+}
+async function draw(chart, audio, label) {
+  const bytes = await (await fetch(audio.src)).arrayBuffer();
+  const sound = await new OfflineAudioContext(1, 1, 24000).decodeAudioData(bytes);
+  const [path, width] = trace(sound.getChannelData(0), sound.sampleRate);
+  const svg = element("svg", { viewBox: `0 0 ${width} 100`, preserveAspectRatio: "none", "aria-hidden": "true" });
+  const played = element("path", { d: path, class: "played" });
+  svg.append(element("path", { d: path }), played);
+  const show = (part) => { played.style.clipPath = `inset(0 ${100 - part * 100}% 0 0)`; };
+  show(0);
+  const button = document.createElement("button");
+  button.style.setProperty("--length", `${sound.duration / SPAN * 100}%`);
+  button.setAttribute("aria-label", label);
+  button.append(svg);
+  button.onclick = () => {
+    const start = audio.paused;
+    for (const other of players) { other.pause(); other.currentTime = 0; }
+    if (start) audio.play();
+  };
+  const follow = () => { show(audio.currentTime / sound.duration); if (!audio.paused) requestAnimationFrame(follow); };
+  audio.onplay = () => { button.classList.add("playing"); follow(); };
+  audio.onpause = () => button.classList.remove("playing");
+  audio.onended = () => { audio.currentTime = 0; show(0); };
+  audio.controls = false;
+  chart.append(button);
+  return sound.duration;
+}
+for (const section of document.querySelectorAll("section")) {
+  const { voice, speeds } = section.dataset;
+  const rows = speeds.split(" ").map((speed) => {
+    const row = document.createElement("div"), name = document.createElement("div"), chart = document.createElement("div");
+    const audio = new Audio(`audio/${voice}-${speed}.flac`);
+    row.className = "track"; chart.className = "chart"; chart.style.setProperty("--span", SPAN);
+    name.innerHTML = `<b>${speed === "1.0" ? "Normal" : `${speed}× asked`}</b><small></small>`;
+    audio.controls = true; audio.preload = "metadata"; players.push(audio);
+    chart.append(audio); row.append(name, chart); section.append(row);
+    return { speed, note: name.querySelector("small"), length: draw(chart, audio, `Play ${voice} at ${speed}×`) };
+  });
+  Promise.all(rows.map((row) => row.length)).then((lengths) => {
+    const normal = lengths[rows.findIndex((row) => row.speed === "1.0")];
+    rows.forEach((row, i) => { row.note.textContent = row.speed === "1.0" ? `${lengths[i].toFixed(1)} s` : `${(normal / lengths[i]).toFixed(2)}× obtained`; });
+  });
+}
+</script>
+</body>
+</html>
