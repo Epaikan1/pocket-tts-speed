@@ -2,7 +2,8 @@
 
 Set the speaking rate of [Pocket TTS](https://github.com/kyutai-labs/pocket-tts)
 as it generates audio, without editing the library or retraining.
-[Listen to samples](https://epaikan1.github.io/pocket-tts-speed/).
+[Listen to samples](https://epaikan1.github.io/pocket-tts-speed/) or download
+the [audio files](docs/audio).
 
 ## Use
 
