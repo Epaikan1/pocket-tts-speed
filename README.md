@@ -132,6 +132,18 @@ Replace `english` with the target model name. Load that model and call
 `set_speed(model, 1.2, axis_path="rate.safetensors")` with a rate inside its range.
 The builder uses internal Pocket TTS methods for latent generation and replay.
 
+## Tests
+
+```bash
+pip install pytest ruff
+ruff check . && ruff format --check .
+python -m pytest
+```
+
+Five tests use the real model. They are skipped when its English weights are not
+in the Hugging Face cache. The results shown next to a commit come from my own
+computer, with these weights, on Linux with Python 3.10, 3.12 and 3.14.
+
 ## Credits
 
 The Pocket TTS weights by Kyutai and the derived English axis are licensed under
